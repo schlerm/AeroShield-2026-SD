@@ -1,0 +1,21 @@
+[submodule "upstream/Damn-Vulnerable-Drone"]
+	path = upstream/Damn-Vulnerable-Drone
+	url = https://github.com/nicholasaleks/Damn-Vulnerable-Drone.git
+[submodule "upstream/mavlink"]
+	path = upstream/mavlink
+	url = https://github.com/mavlink/mavlink.git
+[submodule "upstream/mavlink-devguide"]
+	path = upstream/mavlink-devguide
+	url = https://github.com/mavlink/mavlink-devguide.git
+[submodule "upstream/MAVSDK"]
+	path = upstream/MAVSDK
+	url = https://github.com/mavlink/MAVSDK.git
+[submodule "upstream/MAVSDK-Python"]
+	path = upstream/MAVSDK-Python
+	url = https://github.com/mavlink/MAVSDK-Python.git
+[submodule "upstream/PX4-Autopilot"]
+	path = upstream/PX4-Autopilot
+	url = https://github.com/PX4/PX4-Autopilot.git
+[submodule "upstream/qgroundcontrol"]
+	path = upstream/qgroundcontrol
+	url = https://github.com/mavlink/qgroundcontrol.git
