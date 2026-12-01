@@ -1,0 +1,27 @@
+# Python environments and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Generated experiment data
+runs/
+*.jsonl
+*.tlog
+*.tlog.raw
+*.BIN
+*.parm
+
+# Archives
+*.zip
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.last_run_id
